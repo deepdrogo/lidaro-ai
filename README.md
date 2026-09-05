@@ -2,7 +2,7 @@
 
 <img src="assets/banner.svg" width="100%" alt="Lidaro AI — Fresh leads. Delivered in real time."/>
 
-<br/><br/>
+<br/>
 
 <img src="assets/icon.png" width="96" alt="Lidaro AI icon"/>
 
