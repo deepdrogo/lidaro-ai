@@ -103,11 +103,11 @@ Lidaro AI is the first full-scale affiliate company built by Drogoz Network (lau
 
 <table>
 <tr>
-<td width="50%" align="center"><img src="assets/lidaro-site-0.jpg" alt="Lidaro AI — Fresh leads, delivered in real time"/><br/><sub>Lidaro AI — Fresh leads, delivered in real time</sub></td>
-<td width="50%" align="center"><img src="assets/lidaro-site-1.jpg" alt="Lidaro AI — live offers"/><br/><sub>Lidaro AI — live offers</sub></td>
+<td width="50%" align="center"><img src="assets/lidaro-site-0.jpg" alt="Lidaro AI marketplace and sample lead activity"/><br/><sub>Lidaro AI marketplace and sample lead activity</sub></td>
+<td width="50%" align="center"><img src="assets/lidaro-site-1.jpg" alt="Lead delivery, permissions and team tools"/><br/><sub>Lead delivery, permissions and team tools</sub></td>
 </tr>
 <tr>
-<td colspan="2" align="center"><img src="assets/lidaro-site-2.jpg" alt="Lidaro AI — price calculator"/><br/><sub>Lidaro AI — price calculator</sub></td>
+<td colspan="2" align="center"><img src="assets/lidaro-site-2.jpg" alt="From the first ad click to delivery and billing"/><br/><sub>From the first ad click to delivery and billing</sub></td>
 </tr>
 </table>
 
